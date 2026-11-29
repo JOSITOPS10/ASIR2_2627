@@ -39,8 +39,28 @@ Mientras la página actual tenga hueco, insertar filas no cambia el tamaño.
 Cuando se llena, SQLite divide la página o reserva una nueva y el archivo crece 4 KB (o lo que valga page_size).
 Los índices también ocupan páginas propias, así que cada índice extra aumenta el tamaño.
 
+¿Cómo optimizarlo?
+
+1.Recuperar espacio con (VACUUM), este reconstruye el archivo sin huecos.
+2.Activar (auto_vacuum) para que se vaya compactando solo, hay que hacerlo antes de crear tabla, o ejecutar (vacuum) después de cambairlo.
+
+- 2. OPTIMIZACIÓN DEL RENDIMIENTO Y MANTENIMIENTO
+ 
+
+
 
 
 
 ## CONFIGURACIÓN BASE DE DATOS (PRINCESAS)
+
+<img width="359" height="70" alt="image" src="https://github.com/user-attachments/assets/6a793f4a-21b6-4c27-999d-e1651005988e" />
+
 ## CONFIGURACIÓN BASE DE DATOS (GTA)
+
+<img width="375" height="92" alt="image" src="https://github.com/user-attachments/assets/552417f5-66cb-4e93-8a12-85713c527d83" />
+
+## BASES CREADAS
+
+<img width="341" height="64" alt="image" src="https://github.com/user-attachments/assets/e29f5ddc-57be-4dbe-af7d-6dba1efff05c" />
+
+
