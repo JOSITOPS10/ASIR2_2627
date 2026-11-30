@@ -47,13 +47,41 @@ Los índices también ocupan páginas propias, así que cada índice extra aumen
 - 2. OPTIMIZACIÓN DEL RENDIMIENTO Y MANTENIMIENTO
  
 
+- 3. COPIAS DE SEGURIDAD Y RESTAURACIÓN
 
+- Realización de una copia de seguridad con el nombre frutitas_bonitas_bonitas.db
 
+<img width="709" height="45" alt="image" src="https://github.com/user-attachments/assets/69a34f09-3b37-472b-b65c-ebee496ce835" />
+
+<img width="854" height="174" alt="image" src="https://github.com/user-attachments/assets/11c4a040-4b04-49c8-ad2e-61d345dce899" />
+
+-  Realiza la restauración desde la copia de seguridad
+
+<img width="405" height="120" alt="image" src="https://github.com/user-attachments/assets/8fbdbc3c-1626-4e0b-b302-46ad60b86a08" />
+
+<img width="448" height="142" alt="image" src="https://github.com/user-attachments/assets/49cae213-a6c8-4c42-95a0-dba9cc30ebc4" />
+
+-  Automatización de backups
+
+Script:
+
+<img width="644" height="374" alt="image" src="https://github.com/user-attachments/assets/78a6490a-1b43-4a19-8685-1d1eeda53dc9" />
+
+Permisos y comprobación del gaurdado.
+
+<img width="883" height="194" alt="image" src="https://github.com/user-attachments/assets/351c40e2-63c2-4fb0-b85b-22aa5b3871e2" />
+
+Para ejecutarlo todos los días a las 23:59:59.
+
+<img width="487" height="232" alt="image" src="https://github.com/user-attachments/assets/568fb277-ee7e-4dce-92b3-c5dea331d64c" />
 
 
 ## CONFIGURACIÓN BASE DE DATOS (PRINCESAS)
 
 <img width="359" height="70" alt="image" src="https://github.com/user-attachments/assets/6a793f4a-21b6-4c27-999d-e1651005988e" />
+
+<img width="507" height="262" alt="image" src="https://github.com/user-attachments/assets/a1d5183f-6c5f-4280-b576-5e7b36181a0c" />
+
 
 ## CONFIGURACIÓN BASE DE DATOS (GTA)
 
