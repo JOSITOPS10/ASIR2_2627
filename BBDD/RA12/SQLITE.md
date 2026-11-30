@@ -75,6 +75,33 @@ Para ejecutarlo todos los días a las 23:59:59.
 
 <img width="487" height="232" alt="image" src="https://github.com/user-attachments/assets/568fb277-ee7e-4dce-92b3-c5dea331d64c" />
 
+- 4. PREGUNTAS
+ 
+ - ¿Cómo impactan los cambios en el PRAGMA en el rendimiento y la seguridad de la base de     datos?
+
+  Los PRAGMA son comandos que cambian cómo funciona SQLite.
+
+  Los que afectan al rendimiento:
+
+  cache_size, temp_store = MEMORY, mmap_size y journal_mode.
+
+  Los que afectan a la seguridad:
+ 
+  synchronous, foreign_keys = ON, secure_delete, query_only y integrity_check
+
+ - ¿Qué mecanismos adicionales usarías para proteger una base de datos SQLite en un           entorno de producción?
+
+  Permisos del archivo, Cifrado, Control de acceso desde la aplicación, Evitar inyección     SQL, Copias de seguridad automáticas, Monitorización y mantenimiento
+
+ - ¿Qué diferencia existe entre los modos de journaling como DELETE, TRUNCATE y WAL en        SQLite?
+
+   DELETE: antes de modificar la base de datos, SQLite guarda una copia de las páginas        originales en un archivo journal.
+    
+   TRUNCATE: funciona igual que DELETE, pero al terminar, en vez de borrar el archivo lo      deja vacío.
+    
+   WAL (Write-Ahead Log): funciona al revés. Los cambios nuevos se añaden a un archivo        aparte (-wal) y el archivo principal no se toca hasta un checkpoint, que pasa los          cambios del -wal al archivo principal. Crea también un archivo -shm.
+
+
 
 ## CONFIGURACIÓN BASE DE DATOS (PRINCESAS)
 
