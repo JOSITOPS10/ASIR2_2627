@@ -46,6 +46,12 @@ Los índices también ocupan páginas propias, así que cada índice extra aumen
 
 - 2. OPTIMIZACIÓN DEL RENDIMIENTO Y MANTENIMIENTO
  
+<img width="577" height="132" alt="image" src="https://github.com/user-attachments/assets/807259ef-74b0-4331-9d7e-c820a75d2935" />
+
+<img width="942" height="273" alt="image" src="https://github.com/user-attachments/assets/ad1c1ec4-c6ad-4ba0-a14c-9230641eaa71" />
+
+<img width="838" height="739" alt="image" src="https://github.com/user-attachments/assets/cafebeb8-08a3-4866-9d66-be937ff8f063" />
+
 
 - 3. COPIAS DE SEGURIDAD Y RESTAURACIÓN
 
