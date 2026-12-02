@@ -1,16 +1,28 @@
 from turtle import *
 
-
-
-fillcolor("yelow")
+fillcolor("yellow")
 begin_fill()
 
-forward(100)
-right(70)
-left(60)
-
-
-
+left(143)
+forward(196)    
+right(154)
+forward(203)    
+left(86)
+forward(160)    
+right(152)
+forward(161)    
+left(75)
+forward(159)   
+right(147)
+forward(141)    
+left(84)
+forward(176)    
+right(142)
+forward(178)    
+left(70)
+forward(222)    
+right(154)
+forward(249)    
 
 end_fill()
 done()
