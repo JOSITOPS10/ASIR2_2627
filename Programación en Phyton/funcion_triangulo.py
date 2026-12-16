@@ -34,14 +34,14 @@ def octagono(lado):
 
 # Funcion de un poligono 
 
-def poligono(LongLado, NumLado, Grados):
+def poligono(LongLado, NumLado):
     for i in range(NumLado):
         t.forward(LongLado)
-        t.right(Grados)
+        t.right(360/NumLado)
 
 for i in range(360):
     t.color(colores[i % len(colores)])
-    poligono(50,6,60)
+    poligono(50,6)
     t.right(15)
 
 turtle.done()
