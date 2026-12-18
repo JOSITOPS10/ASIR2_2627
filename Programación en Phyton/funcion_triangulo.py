@@ -41,7 +41,7 @@ def poligono(LongLado, NumLado):
 
 for i in range(360):
     t.color(colores[i % len(colores)])
-    poligono(50,6)
+    poligono(50,6) 
     t.right(15)
 
 turtle.done()
